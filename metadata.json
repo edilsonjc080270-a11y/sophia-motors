@@ -1,0 +1,6 @@
+{
+  "name": "SOPHIA Motors",
+  "description": "Veículos elétricos e híbridos que unem tecnologia avançada, respeito à natureza, baixo custo de manutenção e garantia total de 10 anos nas baterias e 8 anos nos demais componentes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
